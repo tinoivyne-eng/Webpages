@@ -1,0 +1,137 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+
+    background-image: url("./Vincho.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Navbar */
+.mainbox {
+    background-color: rgba(62, 123, 255, 0.9);
+    border-bottom: 2px solid black;
+    width: 100%;
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+/* Back button */
+
+
+.innerbox img {
+    margin: 2;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    border-radius: 30px;
+}
+
+.innerbox a:hover {
+    color: rgb(255, 255, 255);
+}
+
+
+/* Nav links */
+.anotherbox {
+    display: flex;
+    gap: 30px;
+}
+
+.anotherbox a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.anotherbox a:hover {
+    color: white;
+}
+
+/* Events Section */
+.events {
+    padding: 60px 20px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+}
+
+.events h1 {
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+/* Grid of cards */
+.event-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    transition: 0.3s;
+    
+    
+    
+   
+}
+
+.event-container :hover{
+
+ transform: scale(1.03);
+ 
+}
+
+/* Event cards */
+.event-card {
+    width: 250px;
+    height: 180px;
+    cursor: pointer;
+
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.Vin{
+
+position: absolute;
+top: 68%;
+left: 5%;
+
+}
+
+.Tin{
+
+position: absolute;
+top: 68%;
+left: 29%;
+
+}
+
+.Lin{
+
+position: absolute;
+top: 68%;
+left: 53%;
+
+}
+
+.Ain{
+
+position: absolute;
+top: 68%;
+left: 77%;
+
+}

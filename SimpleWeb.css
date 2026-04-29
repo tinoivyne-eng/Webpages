@@ -1,0 +1,177 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    background-color: rgb(203, 255, 255);
+    font-family: Arial, sans-serif;
+}
+
+/* Homepage section */
+#Homepage {
+    width: 100%;
+}
+
+/* Navbar */
+.mainbox {
+    background-color: rgb(62, 123, 255);
+    border-bottom: 2px solid black;
+    width: 100%;
+    height: 70px;
+    
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+/* Logo */
+.innerbox img {
+    margin: 2;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.innerbox :hover {
+   transform: scale(1.03);
+}
+
+
+/* Navigation */
+.anotherbox {
+    display: flex;
+    gap: 30px;
+}
+
+/* Links */
+.anotherbox a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+    
+}
+
+.anotherbox a:hover {
+
+    color: white;
+}
+
+/* Hero Section */
+.hero {
+    height: 80vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Hero content */
+.hero-text h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+
+.foot{
+
+    justify-content: center;
+    position: calc(center);
+    text-align: center;
+
+
+}
+
+
+
+
+/* Button */
+.hero-text button {
+    padding: 10px 20px;
+    border: none;
+    background-color: rgb(62, 123, 255);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.hero-text button:hover {
+    background-color: black;
+}
+
+
+
+
+/* last */
+
+/* Events Section */
+.events {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Title */
+.events h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+    
+}
+
+/* Container holding the boxes */
+.event-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    transition: 0.3s;
+    
+}
+
+.event-container :hover {
+    color: rgb(0, 0, 0);
+    transform: scale(1.03);
+}
+
+
+/* Individual boxes */
+.event-box {
+    width: 250px;
+    height: 200px;
+    background-color: white;
+    
+
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+
+   
+   
+    cursor: pointer;
+   
+
+    /* optional shadow for modern look */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+body {
+    background-image: url("./Vincho.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+

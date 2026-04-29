@@ -1,0 +1,46 @@
+.box{
+
+border: 2px solid black;
+border-radius: 50 px;
+width: 80px ;
+height: 80px ;
+text-align: center;
+display: flex;
+justify-content: center;
+
+
+
+}
+
+body{
+
+display: flex;
+justify-content: center;
+flex-direction: column;
+
+
+
+}
+
+.box2{
+
+border: 2px solid black;
+border-radius: 50 px;
+width: 80px ;
+height: 80px ;
+text-align: center;
+display: flex;
+justify-content: center;
+
+
+}
+
+#Homepage{
+
+width: 100%;
+height: 100vh;
+
+
+
+
+}

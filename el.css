@@ -1,0 +1,149 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    background-color: rgb(203, 255, 255);
+    font-family: Arial, sans-serif;
+}
+
+/* Homepage section */
+#Homepage {
+    width: 100%;
+}
+
+/* Navbar */
+.mainbox {
+    background-color: rgb(62, 123, 255);
+    border-bottom: 2px solid black;
+    width: 100%;
+    height: 70px;
+    
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+/* Logo button */
+.innerbox img {
+    margin: 2;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    border-radius: 30px;
+}
+
+.innerbox a:hover {
+    color: rgb(255, 255, 255);
+}
+
+
+/* Navigation */
+.anotherbox {
+    display: flex;
+    gap: 30px;
+}
+
+/* Links */
+.anotherbox a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+    
+}
+
+.anotherbox a:hover {
+    color: aliceblue;
+}
+
+/* Hero Section */
+.hero {
+    height: 80vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Hero content */
+.hero-text h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* Button */
+.hero-text button {
+    padding: 10px 20px;
+    border: none;
+    background-color: rgb(62, 123, 255);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.hero-text button:hover {
+    background-color: black;
+}
+
+
+
+
+/* last */
+
+
+body {
+    background-image: url("./coppy.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Improve hero text readability */
+.hero-text {
+    max-width: 600px;
+    color: rgb(0, 0, 0);
+}
+
+/* Add spacing between paragraphs */
+.hero-text p {
+    line-height: 1.6;
+}
+
+/* Optional: make navbar slightly transparent for modern look */
+.mainbox {
+    background-color: rgba(62, 123, 255, 0.9);
+    text-decoration: none;
+}
+
+
+/* logo button */
+.innerbox img {
+    margin: 2;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    border-radius: 30px;
+    transition: 0.3s;
+    
+}
+
+.innerbox :hover {
+ transform: scale(1.03);
+}
+
+
